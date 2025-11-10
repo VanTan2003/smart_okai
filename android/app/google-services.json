@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "543355272723",
+    "project_id": "okai-c7965",
+    "storage_bucket": "okai-c7965.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:543355272723:android:33651a3c5e81165e2809e6",
+        "android_client_info": {
+          "package_name": "com.example.project_okai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "543355272723-n4kut4rtsidk5tt21l928rgdvtondut1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.project_okai",
+            "certificate_hash": "43fa969b2efd6c10bd8ba617d48599835a42ae70"
+          }
+        },
+        {
+          "client_id": "543355272723-illfm68lra45s4k36aqe37krroibiubg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPSXXAhuTLJqQeFdPo9Rh-mCvTdJyZs-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "543355272723-illfm68lra45s4k36aqe37krroibiubg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "543355272723-g9nbob6a7c12pnj5hmhjfve0n37k2gv8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.projectOkai"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

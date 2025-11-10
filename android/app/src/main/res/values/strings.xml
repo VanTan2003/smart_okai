@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Okai App</string>
+    <string name="facebook_app_id">4107447006188604</string>
+    <string name="fb_login_protocol_scheme">fb4107447006188604</string>
+    <string name="facebook_client_token">9dd6e6f7bd1a8fa97d3b11334a6411ec</string>
+    <color name="com_facebook_button_background_color_disabled">#DFE0E4</color>
+    <color name="com_facebook_button_background_color_focused">#29487d</color>
+    <color name="com_facebook_button_background_color_focused_disabled">#B1B4BB</color>
+    <color name="com_facebook_button_background_color_pressed">#29487d</color>
+    <color name="com_facebook_button_border_color_focused">#29487d</color>
+</resources>
